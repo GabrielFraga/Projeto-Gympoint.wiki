@@ -1,1 +1,3 @@
-![](https://imgur.com/2Tc9Udw)Welcome to the Projeto-Gympoint wiki!
+[[images/web-gerenciamento-alunos.png]]
+[[images/web-gerenciamento-alunos.png]]
+[[images/web-gerenciamento-alunos.png]]
